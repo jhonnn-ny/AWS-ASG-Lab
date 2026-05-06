@@ -1,3 +1,148 @@
+# 📈 AWS Auto Scaling Group (ASG) Lab
+
+## 📌 Overview
+
+This project demonstrates the implementation of **AWS Auto Scaling Groups (ASG)** to automatically manage and scale EC2 instances based on demand.
+
+The lab simulates a real-world scenario where application load varies, requiring dynamic scaling to ensure **high availability, performance, and cost optimization**.
+
+---
+
+## 🧱 Solution Architecture
+
+The architecture is designed to automatically adjust capacity based on load:
+
+1. Users access the application
+2. Traffic reaches EC2 instances
+3. Auto Scaling Group monitors metrics (e.g., CPU usage)
+4. Instances are automatically launched or terminated
+5. System maintains desired performance and availability
+
+```id="q9zp7d"
+User → Application → EC2 Instances (ASG)
+                        ↑        ↓
+                 Scale Out   Scale In
+```
+
+---
+
+## ⚙️ Technologies Used
+
+* AWS EC2
+* AWS Auto Scaling Group (ASG)
+* AWS CloudWatch (metrics & alarms)
+* Launch Template
+* Linux (Ubuntu)
+
+---
+
+## 🔄 Auto Scaling Strategy
+
+### 🔹 Dynamic Scaling
+
+* Scale-out triggered by high CPU utilization
+* Scale-in triggered by low demand
+* Automatic adjustment between:
+
+  * Minimum capacity
+  * Desired capacity
+  * Maximum capacity
+
+The ASG continuously ensures the number of instances matches the required capacity.
+
+---
+
+## 🩺 Health Checks & Self-Healing
+
+* EC2 health checks monitor instance status
+* Unhealthy instances are automatically terminated and replaced
+* Ensures system reliability without manual intervention
+
+---
+
+## 🖥️ Environment
+
+* EC2 instances managed by ASG
+* Launch Template configured
+* Multi-AZ deployment (optional for high availability)
+* Open ports:
+
+  * 22 (SSH)
+  * 80 (HTTP)
+
+---
+
+## 📊 Simulated Results & Impact
+
+This lab demonstrates real-world benefits of Auto Scaling:
+
+* 🚀 **High Availability:** Maintains service during traffic spikes
+* ⚡ **Performance Optimization:** Automatic scaling reduces latency under load
+* 💰 **Cost Reduction:** Up to ~50% savings by scaling down during low usage
+* 🔁 **Self-Healing:** 100% automatic replacement of unhealthy instances
+* ⏱️ **Response Time to Load:** Scaling actions triggered within seconds/minutes
+
+---
+
+## 📈 DevOps & ATS Keywords
+
+AWS • Auto Scaling • EC2 • Cloud Computing • High Availability • Scalability • Elasticity • CloudWatch • Monitoring • DevOps • Infrastructure • Performance Optimization • Cost Optimization • Load Management • Fault Tolerance • Reliability Engineering • Distributed Systems • Cloud Architecture • Automation
+
+---
+
+## 📈 Best Practices Applied
+
+* Horizontal scaling architecture
+* Use of CloudWatch metrics for automation
+* Self-healing infrastructure design
+* Separation of configuration using Launch Templates
+* Cost-efficient resource management
+
+---
+
+## 🎯 Project Goals
+
+* Understand Auto Scaling concepts in AWS
+* Implement dynamic infrastructure scaling
+* Simulate real-world traffic scenarios
+* Build production-ready cloud architecture skills
+
+---
+
+## 🚀 Future Improvements
+
+* Integrate with Elastic Load Balancer (ELB)
+* Implement Target Tracking Scaling Policies
+* Add predictive scaling
+* Use Terraform for Infrastructure as Code (IaC)
+* Combine with CI/CD pipeline for full automation
+
+---
+
+## 👨‍💻 Author
+
+**Jhonatan Alves**
+Aspiring Cloud & DevOps Engineer
+Focus: AWS | Scalability | Automation
+
+---
+
+## 📬 Contact
+
+* LinkedIn: https://www.linkedin.com/in/jhonatan-alves0
+* GitHub: https://github.com/jhonnn-ny
+
+---
+
+## ⭐ Final Notes
+
+This project showcases the implementation of **scalable and resilient cloud infrastructure**, highlighting key DevOps principles such as automation, elasticity, and high availability.
+
+It reflects real-world scenarios where systems must dynamically adapt to changing demand while maintaining performance and minimizing costs.
+
+Open to feedback and collaboration.
+
+
 # AWS-ASG-Lab
 Creating Auto Scaling Group with CLI (Linux)
 ### **Task 1.3: Creating a new EC2 Instance**
